@@ -37,7 +37,7 @@ created_at: "2026-12-20"
 **Total time spent: 3h**
 
 
-# December 21th: <Making the design!>
+# December 22th: <Making the design!>
 <With starting to work on pcb, I needed to get a solid design that Im gonna make my tomagatchi based off. I wanted design something genuinely custom and unique, so i didnt want to have any basic shape. I decides using this upside down heart shape after so many different ideas.>>
 ![Sketches for the pcb design](https://cdn.hackclub.com/01a29b0b-cc17-7929-91b4-a57fc7239d30/paste-1797897569659.png)
 
