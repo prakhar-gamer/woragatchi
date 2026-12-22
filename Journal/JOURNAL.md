@@ -49,3 +49,19 @@ created_at: "2026-12-20"
 
 
 **Total time spent: 2h**
+
+# December 22th: <Finishing the PCB!>
+<fixed the footprints like the switches again, becuase i messed up the first time 
+I fixed to footprints like the switches that I messed up with becasue. i accidentally lnked to wrong ones.
+![switch footprint v2](https://cdn.hackclub.com/01a29ed2-3289-75a3-96b6-3429645cc4f5/paste-1797960904108.png)>>
+
+<Then I worked on finishing up the routing, I tried to keep everything in the top layer, but with my wierd orrientation I had to use some routing in the back of the pcb. This took kind of long because I tried making the routing nice, but by the end i would have to reset because one of the routes required just became impossible, but here it is done!
+![finished routing](https://cdn.hackclub.com/01a29eee-229f-7f81-90c1-4a9b2d8439df/paste-1797962734637.png)>>
+
+<DRC Flagged a lot of errors, and one of them regarding the buzzer i swapped in had messed up with the eda import, so I had to fix the import for it, and then I added a gnd fill to both sides rather then just the back, because some of the connections for somereason were not connected to gnd. Other then that the rest were just silkart clipping warnings but I don't care if that parts gets clipped.
+![DRC Start](https://cdn.hackclub.com/01a29eef-2396-7e78-bce5-bc761486027e/paste-1797962800744.png)
+
+
+![DRC End](https://cdn.hackclub.com/01a29ef7-0382-76e5-ad58-301c06535fb4/paste-1797963316981.png)
+>>
+**Total time spent: 1.5h**

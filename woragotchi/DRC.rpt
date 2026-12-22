@@ -1,0 +1,493 @@
+** Drc report for woragotchi.kicad_pcb **
+** Created on 2026-12-22T10:13:17 **
+** Report includes: Errors, Warnings **
+
+** Found 119 DRC violations **
+[silk_edge_clearance]: Silkscreen clipped by board edge
+    Rule: board setup constraints silk; warning
+    @(202.9495 mm, 109.7751 mm): Segment on Edge.Cuts
+    @(203.7446 mm, 109.3360 mm): Segment of U1 on F.Silkscreen
+[silk_edge_clearance]: Silkscreen clipped by board edge
+    Rule: board setup constraints silk; warning
+    @(198.8024 mm, 104.6627 mm): Segment on Edge.Cuts
+    @(195.6270 mm, 101.2184 mm): Segment of U1 on F.Silkscreen
+[silk_edge_clearance]: Silkscreen clipped by board edge
+    Rule: board setup constraints silk; warning
+    @(198.8024 mm, 104.6627 mm): Segment on Edge.Cuts
+    @(195.6270 mm, 101.2184 mm): Segment of U1 on F.Silkscreen
+[silk_edge_clearance]: Silkscreen clipped by board edge
+    Rule: board setup constraints silk; warning
+    @(198.8024 mm, 104.6627 mm): Segment on Edge.Cuts
+    @(195.6270 mm, 101.2184 mm): Segment of U1 on F.Silkscreen
+[silk_edge_clearance]: Silkscreen clipped by board edge
+    Rule: board setup constraints silk; warning
+    @(202.9495 mm, 109.7751 mm): Segment on Edge.Cuts
+    @(202.6742 mm, 109.6940 mm): Arc of U1 on F.Silkscreen
+[silk_edge_clearance]: Silkscreen clipped by board edge
+    Rule: board setup constraints silk; warning
+    @(196.0477 mm, 103.7783 mm): Segment on Edge.Cuts
+    @(197.0207 mm, 104.0405 mm): Arc of U1 on F.Silkscreen
+[silk_edge_clearance]: Silkscreen clipped by board edge
+    Rule: board setup constraints silk; warning
+    @(190.8563 mm, 103.3900 mm): Segment on Edge.Cuts
+    @(195.6652 mm, 98.5709 mm): Polygon of G*** on F.Silkscreen
+[silk_edge_clearance]: Silkscreen clipped by board edge
+    Rule: board setup constraints silk; warning
+    @(250.0325 mm, 115.7322 mm): Segment on Edge.Cuts
+    @(250.6263 mm, 114.7836 mm): Polygon of G*** on F.Silkscreen
+[silk_edge_clearance]: Silkscreen clipped by board edge
+    Rule: board setup constraints silk; warning
+    @(174.5017 mm, 101.3022 mm): Segment on Edge.Cuts
+    @(225.8569 mm, 70.7986 mm): Polygon of G*** on F.Silkscreen
+[text_height]: Text height out of range (board setup constraints silk text height min height 0.8000 mm; actual 0.6350 mm)
+    Rule: board setup constraints silk text height; warning
+    @(215.4797 mm, 105.7750 mm): Reference field of U1
+[silk_overlap]: Silkscreen clearance
+    Rule: board setup constraints silk; warning
+    @(225.8569 mm, 70.7986 mm): Polygon of G*** on F.Silkscreen
+    @(230.5000 mm, 87.5000 mm): Reference field of U3
+[silk_overlap]: Silkscreen clearance
+    Rule: board setup constraints silk; warning
+    @(226.5000 mm, 87.5000 mm): Circle of U3 on F.Silkscreen
+    @(225.8569 mm, 70.7986 mm): Polygon of G*** on F.Silkscreen
+[silk_overlap]: Silkscreen clearance
+    Rule: board setup constraints silk; warning
+    @(225.8569 mm, 70.7986 mm): Polygon of G*** on F.Silkscreen
+    @(220.3227 mm, 96.2793 mm): Segment of U1 on F.Silkscreen
+[silk_overlap]: Silkscreen clearance
+    Rule: board setup constraints silk; warning
+    @(195.6652 mm, 98.5709 mm): Polygon of G*** on F.Silkscreen
+    @(195.6270 mm, 101.2184 mm): Segment of U1 on F.Silkscreen
+[silk_overlap]: Silkscreen clearance
+    Rule: board setup constraints silk; warning
+    @(207.3915 mm, 103.2482 mm): Polygon of G*** on F.Silkscreen
+    @(195.6270 mm, 101.2184 mm): Segment of U1 on F.Silkscreen
+[silk_overlap]: Silkscreen clearance
+    Rule: board setup constraints silk; warning
+    @(195.6652 mm, 98.5709 mm): Polygon of G*** on F.Silkscreen
+    @(195.6270 mm, 101.2184 mm): Segment of U1 on F.Silkscreen
+[silk_overlap]: Silkscreen clearance
+    Rule: board setup constraints silk; warning
+    @(207.3915 mm, 103.2482 mm): Polygon of G*** on F.Silkscreen
+    @(195.6270 mm, 101.2184 mm): Segment of U1 on F.Silkscreen
+[silk_overlap]: Silkscreen clearance
+    Rule: board setup constraints silk; warning
+    @(195.6652 mm, 98.5709 mm): Polygon of G*** on F.Silkscreen
+    @(195.6270 mm, 101.2184 mm): Segment of U1 on F.Silkscreen
+[silk_overlap]: Silkscreen clearance
+    Rule: board setup constraints silk; warning
+    @(207.3915 mm, 103.2482 mm): Polygon of G*** on F.Silkscreen
+    @(195.6270 mm, 101.2184 mm): Segment of U1 on F.Silkscreen
+[silk_overlap]: Silkscreen clearance
+    Rule: board setup constraints silk; warning
+    @(195.6652 mm, 98.5709 mm): Polygon of G*** on F.Silkscreen
+    @(207.7503 mm, 86.4010 mm): Segment of U1 on F.Silkscreen
+[silk_overlap]: Silkscreen clearance
+    Rule: board setup constraints silk; warning
+    @(195.6652 mm, 98.5709 mm): Polygon of G*** on F.Silkscreen
+    @(196.9740 mm, 99.8714 mm): Arc of U1 on F.Silkscreen
+[silk_overlap]: Silkscreen clearance
+    Rule: board setup constraints silk; warning
+    @(207.7503 mm, 86.4010 mm): Segment of U1 on F.Silkscreen
+    @(225.8569 mm, 70.7986 mm): Polygon of G*** on F.Silkscreen
+[silk_overlap]: Silkscreen clearance
+    Rule: board setup constraints silk; warning
+    @(209.0974 mm, 87.7480 mm): Arc of U1 on F.Silkscreen
+    @(225.8569 mm, 70.7986 mm): Polygon of G*** on F.Silkscreen
+[silk_overlap]: Silkscreen clearance
+    Rule: board setup constraints silk; warning
+    @(200.5201 mm, 81.1336 mm): Polygon of G*** on F.Silkscreen
+    @(196.6000 mm, 67.1000 mm): Segment of U2 on F.Silkscreen
+[silk_overlap]: Silkscreen clearance
+    Rule: board setup constraints silk; warning
+    @(215.4797 mm, 105.7750 mm): Reference field of U1
+    @(225.8569 mm, 70.7986 mm): Polygon of G*** on F.Silkscreen
+[silk_overlap]: Silkscreen clearance
+    Rule: board setup constraints silk; warning
+    @(225.8569 mm, 70.7986 mm): Polygon of G*** on F.Silkscreen
+    @(220.3227 mm, 98.9734 mm): Segment of U1 on F.Silkscreen
+[silk_overlap]: Silkscreen clearance
+    Rule: board setup constraints silk; warning
+    @(225.8569 mm, 70.7986 mm): Polygon of G*** on F.Silkscreen
+    @(196.6000 mm, 67.1000 mm): Segment of U2 on F.Silkscreen
+[silk_overlap]: Silkscreen clearance
+    Rule: board setup constraints silk; warning
+    @(196.6000 mm, 94.9000 mm): Segment of U2 on F.Silkscreen
+    @(225.8569 mm, 70.7986 mm): Polygon of G*** on F.Silkscreen
+[silk_overlap]: Silkscreen clearance
+    Rule: board setup constraints silk; warning
+    @(189.5000 mm, 94.9000 mm): Segment of U2 on F.Silkscreen
+    @(225.8569 mm, 70.7986 mm): Polygon of G*** on F.Silkscreen
+[silk_overlap]: Silkscreen clearance
+    Rule: board setup constraints silk; warning
+    @(189.5000 mm, 91.1500 mm): Segment of U2 on F.Silkscreen
+    @(225.8569 mm, 70.7986 mm): Polygon of G*** on F.Silkscreen
+[silk_overlap]: Silkscreen clearance
+    Rule: board setup constraints silk; warning
+    @(207.3915 mm, 103.2482 mm): Polygon of G*** on F.Silkscreen
+    @(206.8523 mm, 109.7497 mm): Arc of U1 on F.Silkscreen
+[silk_overlap]: Silkscreen clearance
+    Rule: board setup constraints silk; warning
+    @(206.9499 mm, 110.8853 mm): Circle of U1 on F.Silkscreen
+    @(207.3915 mm, 103.2482 mm): Polygon of G*** on F.Silkscreen
+[silk_overlap]: Silkscreen clearance
+    Rule: board setup constraints silk; warning
+    @(207.1359 mm, 112.3158 mm): Circle of U1 on F.Silkscreen
+    @(207.3915 mm, 103.2482 mm): Polygon of G*** on F.Silkscreen
+[silk_overlap]: Silkscreen clearance
+    Rule: board setup constraints silk; warning
+    @(211.2889 mm, 107.3020 mm): Polygon of G*** on F.Silkscreen
+    @(214.0000 mm, 110.0000 mm): Reference field of G***
+[silk_overlap]: Silkscreen clearance
+    Rule: board setup constraints silk; warning
+    @(211.2889 mm, 107.3020 mm): Polygon of G*** on F.Silkscreen
+    @(217.5000 mm, 115.0000 mm): Reference field of SW1
+[silk_overlap]: Silkscreen clearance
+    Rule: board setup constraints silk; warning
+    @(211.2889 mm, 107.3020 mm): Polygon of G*** on F.Silkscreen
+    @(220.3227 mm, 98.9734 mm): Segment of U1 on F.Silkscreen
+[silk_overlap]: Silkscreen clearance
+    Rule: board setup constraints silk; warning
+    @(176.2794 mm, 66.6208 mm): Polygon of G*** on F.Silkscreen
+    @(169.4000 mm, 67.1000 mm): Segment of U2 on F.Silkscreen
+[silk_overlap]: Silkscreen clearance
+    Rule: board setup constraints silk; warning
+    @(193.9543 mm, 76.0347 mm): Polygon of G*** on F.Silkscreen
+    @(196.6000 mm, 67.1000 mm): Segment of U2 on F.Silkscreen
+[silk_overlap]: Silkscreen clearance
+    Rule: board setup constraints silk; warning
+    @(234.7500 mm, 127.0000 mm): Segment of SW2 on F.Silkscreen
+    @(250.6263 mm, 114.7836 mm): Polygon of G*** on F.Silkscreen
+[silk_overlap]: Silkscreen clearance
+    Rule: board setup constraints silk; warning
+    @(250.6263 mm, 114.7836 mm): Polygon of G*** on F.Silkscreen
+    @(235.2500 mm, 124.2500 mm): Segment of SW2 on F.Silkscreen
+[silk_overlap]: Silkscreen clearance
+    Rule: board setup constraints silk; warning
+    @(235.9000 mm, 125.0000 mm): Circle of SW2 on F.Silkscreen
+    @(250.6263 mm, 114.7836 mm): Polygon of G*** on F.Silkscreen
+[silk_overlap]: Silkscreen clearance
+    Rule: board setup constraints silk; warning
+    @(235.9000 mm, 128.0000 mm): Circle of SW2 on F.Silkscreen
+    @(250.6263 mm, 114.7836 mm): Polygon of G*** on F.Silkscreen
+[silk_overlap]: Silkscreen clearance
+    Rule: board setup constraints silk; warning
+    @(238.7500 mm, 128.7500 mm): Segment of SW2 on F.Silkscreen
+    @(250.6263 mm, 114.7836 mm): Polygon of G*** on F.Silkscreen
+[silk_overlap]: Silkscreen clearance
+    Rule: board setup constraints silk; warning
+    @(250.6263 mm, 114.7836 mm): Polygon of G*** on F.Silkscreen
+    @(239.4000 mm, 126.0000 mm): Segment of SW2 on F.Silkscreen
+[silk_overlap]: Silkscreen clearance
+    Rule: board setup constraints silk; warning
+    @(250.6263 mm, 114.7836 mm): Polygon of G*** on F.Silkscreen
+    @(237.0000 mm, 126.5000 mm): Circle of SW2 on F.Silkscreen
+[silk_overlap]: Silkscreen clearance
+    Rule: board setup constraints silk; warning
+    @(238.1000 mm, 125.0000 mm): Circle of SW2 on F.Silkscreen
+    @(250.6263 mm, 114.7836 mm): Polygon of G*** on F.Silkscreen
+[silk_overlap]: Silkscreen clearance
+    Rule: board setup constraints silk; warning
+    @(250.6263 mm, 114.7836 mm): Polygon of G*** on F.Silkscreen
+    @(238.1000 mm, 128.0000 mm): Circle of SW2 on F.Silkscreen
+[silk_overlap]: Silkscreen clearance
+    Rule: board setup constraints silk; warning
+    @(223.4000 mm, 139.0000 mm): Reference field of SW3
+    @(222.7367 mm, 139.1933 mm): Polygon of G*** on F.Silkscreen
+[silk_overlap]: Silkscreen clearance
+    Rule: board setup constraints silk; warning
+    @(227.3349 mm, 141.7605 mm): Polygon of G*** on F.Silkscreen
+    @(225.1500 mm, 146.7500 mm): Segment of SW3 on F.Silkscreen
+[silk_overlap]: Silkscreen clearance
+    Rule: board setup constraints silk; warning
+    @(227.3349 mm, 141.7605 mm): Polygon of G*** on F.Silkscreen
+    @(225.8000 mm, 144.0000 mm): Segment of SW3 on F.Silkscreen
+[silk_overlap]: Silkscreen clearance
+    Rule: board setup constraints silk; warning
+    @(222.7367 mm, 139.1933 mm): Polygon of G*** on F.Silkscreen
+    @(223.4000 mm, 144.5000 mm): Circle of SW3 on F.Silkscreen
+[silk_overlap]: Silkscreen clearance
+    Rule: board setup constraints silk; warning
+    @(221.1500 mm, 145.0000 mm): Segment of SW3 on F.Silkscreen
+    @(222.7367 mm, 139.1933 mm): Polygon of G*** on F.Silkscreen
+[silk_overlap]: Silkscreen clearance
+    Rule: board setup constraints silk; warning
+    @(221.6500 mm, 142.2500 mm): Segment of SW3 on F.Silkscreen
+    @(222.7367 mm, 139.1933 mm): Polygon of G*** on F.Silkscreen
+[silk_overlap]: Silkscreen clearance
+    Rule: board setup constraints silk; warning
+    @(220.8000 mm, 142.2500 mm): Circle of SW3 on F.Silkscreen
+    @(222.7367 mm, 139.1933 mm): Polygon of G*** on F.Silkscreen
+[silk_overlap]: Silkscreen clearance
+    Rule: board setup constraints silk; warning
+    @(222.3000 mm, 143.0000 mm): Circle of SW3 on F.Silkscreen
+    @(222.7367 mm, 139.1933 mm): Polygon of G*** on F.Silkscreen
+[silk_overlap]: Silkscreen clearance
+    Rule: board setup constraints silk; warning
+    @(221.3238 mm, 111.5290 mm): Polygon of G*** on F.Silkscreen
+    @(219.9000 mm, 120.0000 mm): Segment of SW1 on F.Silkscreen
+[silk_over_copper]: Silkscreen clipped by solder mask
+    Local override; warning
+    @(195.6652 mm, 98.5709 mm): Polygon of G*** on F.Silkscreen
+    @(202.8112 mm, 105.7085 mm): Pad 15 [unconnected-(U1-D3/MTDI-Pad15)] of U1 on F.Cu
+[silk_over_copper]: Silkscreen clipped by solder mask
+    Local override; warning
+    @(195.6652 mm, 98.5709 mm): Polygon of G*** on F.Silkscreen
+    @(201.0151 mm, 103.9125 mm): Pad 16 [unconnected-(U1-D5/MTDO-Pad16)] of U1 on F.Cu
+[silk_over_copper]: Silkscreen clipped by solder mask
+    Local override; warning
+    @(195.6652 mm, 98.5709 mm): Polygon of G*** on F.Silkscreen
+    @(202.8112 mm, 102.1164 mm): Pad 18 [unconnected-(U1-GND-Pad18)] of U1 on F.Cu
+[silk_over_copper]: Silkscreen clipped by solder mask
+    Local override; warning
+    @(195.6652 mm, 98.5709 mm): Polygon of G*** on F.Silkscreen
+    @(197.2434 mm, 98.7039 mm): PTH pad 14 [unconnected-(U1-VBUS-Pad14)_1] of U1
+[silk_over_copper]: Silkscreen clipped by solder mask
+    Local override; warning
+    @(195.6652 mm, 98.5709 mm): Polygon of G*** on F.Silkscreen
+    @(196.6530 mm, 98.1135 mm): Pad 14 [unconnected-(U1-VBUS-Pad14)] of U1 on F.Cu
+[silk_over_copper]: Silkscreen clipped by solder mask
+    Local override; warning
+    @(207.7503 mm, 86.4010 mm): Segment of U1 on F.Silkscreen
+    @(207.4293 mm, 87.3372 mm): Pad 8 [unconnected-(U1-D7-Pad8)] of U1 on F.Cu
+[silk_over_copper]: Silkscreen clipped by solder mask
+    Local override; warning
+    @(207.7503 mm, 86.4010 mm): Segment of U1 on F.Silkscreen
+    @(205.6333 mm, 89.1333 mm): Pad 9 [unconnected-(U1-D8-Pad9)] of U1 on F.Cu
+[silk_over_copper]: Silkscreen clipped by solder mask
+    Local override; warning
+    @(207.7503 mm, 86.4010 mm): Segment of U1 on F.Silkscreen
+    @(203.8372 mm, 90.9293 mm): Pad 10 [unconnected-(U1-D9/BOOT-Pad10)] of U1 on F.Cu
+[silk_over_copper]: Silkscreen clipped by solder mask
+    Local override; warning
+    @(207.7503 mm, 86.4010 mm): Segment of U1 on F.Silkscreen
+    @(202.0412 mm, 92.7254 mm): Pad 11 [Net-(U1-D10)] of U1 on F.Cu
+[silk_over_copper]: Silkscreen clipped by solder mask
+    Local override; warning
+    @(207.7503 mm, 86.4010 mm): Segment of U1 on F.Silkscreen
+    @(200.2451 mm, 94.5214 mm): Pad 12 [+3V3] of U1 on F.Cu
+[silk_over_copper]: Silkscreen clipped by solder mask
+    Local override; warning
+    @(207.7503 mm, 86.4010 mm): Segment of U1 on F.Silkscreen
+    @(198.4491 mm, 96.3175 mm): Pad 13 [GND] of U1 on F.Cu
+[silk_over_copper]: Silkscreen clipped by solder mask
+    Local override; warning
+    @(207.7503 mm, 86.4010 mm): Segment of U1 on F.Silkscreen
+    @(196.6530 mm, 98.1135 mm): Pad 14 [unconnected-(U1-VBUS-Pad14)] of U1 on F.Cu
+[silk_over_copper]: Silkscreen clipped by solder mask
+    Local override; warning
+    @(200.5201 mm, 81.1336 mm): Polygon of G*** on F.Silkscreen
+    @(200.1150 mm, 81.2750 mm): PTH pad 1 [+BATT] of BT1
+[silk_over_copper]: Silkscreen clipped by solder mask
+    Local override; warning
+    @(225.8569 mm, 70.7986 mm): Polygon of G*** on F.Silkscreen
+    @(226.5000 mm, 84.2500 mm): PTH pad 1 [Net-(U1-D10)] of U3
+[silk_over_copper]: Silkscreen clipped by solder mask
+    Local override; warning
+    @(225.8569 mm, 70.7986 mm): Polygon of G*** on F.Silkscreen
+    @(208.0197 mm, 87.9276 mm): PTH pad 8 [unconnected-(U1-D7-Pad8)_1] of U1
+[silk_over_copper]: Silkscreen clipped by solder mask
+    Local override; warning
+    @(225.8569 mm, 70.7986 mm): Polygon of G*** on F.Silkscreen
+    @(207.4293 mm, 87.3372 mm): Pad 8 [unconnected-(U1-D7-Pad8)] of U1 on F.Cu
+[silk_over_copper]: Silkscreen clipped by solder mask
+    Local override; warning
+    @(225.8569 mm, 70.7986 mm): Polygon of G*** on F.Silkscreen
+    @(218.5000 mm, 72.5000 mm): NPTH pad of REF**
+[silk_over_copper]: Silkscreen clipped by solder mask
+    Local override; warning
+    @(225.8569 mm, 70.7986 mm): Polygon of G*** on F.Silkscreen
+    @(213.9983 mm, 104.6825 mm): Pad 4 [Net-(U1-D3)] of U1 on F.Cu
+[silk_over_copper]: Silkscreen clipped by solder mask
+    Local override; warning
+    @(225.8569 mm, 70.7986 mm): Polygon of G*** on F.Silkscreen
+    @(213.4079 mm, 104.0921 mm): PTH pad 4 [Net-(U1-D3)] of U1
+[silk_over_copper]: Silkscreen clipped by solder mask
+    Local override; warning
+    @(225.8569 mm, 70.7986 mm): Polygon of G*** on F.Silkscreen
+    @(210.8899 mm, 102.1200 mm): PTH pad 21 [+BATT] of U1
+[silk_over_copper]: Silkscreen clipped by solder mask
+    Local override; warning
+    @(225.8569 mm, 70.7986 mm): Polygon of G*** on F.Silkscreen
+    @(209.5429 mm, 103.4670 mm): PTH pad 22 [GND] of U1
+[silk_over_copper]: Silkscreen clipped by solder mask
+    Local override; warning
+    @(225.8569 mm, 70.7986 mm): Polygon of G*** on F.Silkscreen
+    @(215.7944 mm, 102.8865 mm): Pad 5 [Net-(U1-D4)] of U1 on F.Cu
+[silk_over_copper]: Silkscreen clipped by solder mask
+    Local override; warning
+    @(225.8569 mm, 70.7986 mm): Polygon of G*** on F.Silkscreen
+    @(215.2039 mm, 102.2961 mm): PTH pad 5 [Net-(U1-D4)] of U1
+[silk_over_copper]: Silkscreen clipped by solder mask
+    Local override; warning
+    @(225.8569 mm, 70.7986 mm): Polygon of G*** on F.Silkscreen
+    @(217.5904 mm, 101.0904 mm): Pad 6 [Net-(U1-D5)] of U1 on F.Cu
+[silk_over_copper]: Silkscreen clipped by solder mask
+    Local override; warning
+    @(225.8569 mm, 70.7986 mm): Polygon of G*** on F.Silkscreen
+    @(217.0000 mm, 100.5000 mm): PTH pad 6 [Net-(U1-D5)] of U1
+[silk_over_copper]: Silkscreen clipped by solder mask
+    Local override; warning
+    @(225.8569 mm, 70.7986 mm): Polygon of G*** on F.Silkscreen
+    @(204.4276 mm, 91.5197 mm): PTH pad 10 [unconnected-(U1-D9/BOOT-Pad10)_1] of U1
+[silk_over_copper]: Silkscreen clipped by solder mask
+    Local override; warning
+    @(225.8569 mm, 70.7986 mm): Polygon of G*** on F.Silkscreen
+    @(203.8372 mm, 90.9293 mm): Pad 10 [unconnected-(U1-D9/BOOT-Pad10)] of U1 on F.Cu
+[silk_over_copper]: Silkscreen clipped by solder mask
+    Local override; warning
+    @(225.8569 mm, 70.7986 mm): Polygon of G*** on F.Silkscreen
+    @(202.6316 mm, 93.3158 mm): PTH pad 11 [Net-(U1-D10)] of U1
+[silk_over_copper]: Silkscreen clipped by solder mask
+    Local override; warning
+    @(225.8569 mm, 70.7986 mm): Polygon of G*** on F.Silkscreen
+    @(202.0412 mm, 92.7254 mm): Pad 11 [Net-(U1-D10)] of U1 on F.Cu
+[silk_over_copper]: Silkscreen clipped by solder mask
+    Local override; warning
+    @(225.8569 mm, 70.7986 mm): Polygon of G*** on F.Silkscreen
+    @(200.8355 mm, 95.1118 mm): PTH pad 12 [+3V3] of U1
+[silk_over_copper]: Silkscreen clipped by solder mask
+    Local override; warning
+    @(225.8569 mm, 70.7986 mm): Polygon of G*** on F.Silkscreen
+    @(200.2451 mm, 94.5214 mm): Pad 12 [+3V3] of U1 on F.Cu
+[silk_over_copper]: Silkscreen clipped by solder mask
+    Local override; warning
+    @(225.8569 mm, 70.7986 mm): Polygon of G*** on F.Silkscreen
+    @(199.0395 mm, 96.9079 mm): PTH pad 13 [GND] of U1
+[silk_over_copper]: Silkscreen clipped by solder mask
+    Local override; warning
+    @(225.8569 mm, 70.7986 mm): Polygon of G*** on F.Silkscreen
+    @(198.4491 mm, 96.3175 mm): Pad 13 [GND] of U1 on F.Cu
+[silk_over_copper]: Silkscreen clipped by solder mask
+    Local override; warning
+    @(225.8569 mm, 70.7986 mm): Polygon of G*** on F.Silkscreen
+    @(194.6500 mm, 92.9000 mm): NPTH pad of U2
+[silk_over_copper]: Silkscreen clipped by solder mask
+    Local override; warning
+    @(207.3915 mm, 103.2482 mm): Polygon of G*** on F.Silkscreen
+    @(208.6102 mm, 110.0707 mm): Pad 1 [Net-(U1-D0)] of U1 on F.Cu
+[silk_over_copper]: Silkscreen clipped by solder mask
+    Local override; warning
+    @(207.3915 mm, 103.2482 mm): Polygon of G*** on F.Silkscreen
+    @(208.0197 mm, 109.4803 mm): PTH pad 1 [Net-(U1-D0)] of U1
+[silk_over_copper]: Silkscreen clipped by solder mask
+    Local override; warning
+    @(211.2889 mm, 107.3020 mm): Polygon of G*** on F.Silkscreen
+    @(208.6102 mm, 110.0707 mm): Pad 1 [Net-(U1-D0)] of U1 on F.Cu
+[silk_over_copper]: Silkscreen clipped by solder mask
+    Local override; warning
+    @(211.2889 mm, 107.3020 mm): Polygon of G*** on F.Silkscreen
+    @(210.4062 mm, 108.2746 mm): Pad 2 [Net-(U1-D1)] of U1 on F.Cu
+[silk_over_copper]: Silkscreen clipped by solder mask
+    Local override; warning
+    @(211.2889 mm, 107.3020 mm): Polygon of G*** on F.Silkscreen
+    @(209.8158 mm, 107.6842 mm): PTH pad 2 [Net-(U1-D1)] of U1
+[silk_over_copper]: Silkscreen clipped by solder mask
+    Local override; warning
+    @(220.3227 mm, 98.9734 mm): Segment of U1 on F.Silkscreen
+    @(208.6102 mm, 110.0707 mm): Pad 1 [Net-(U1-D0)] of U1 on F.Cu
+[silk_over_copper]: Silkscreen clipped by solder mask
+    Local override; warning
+    @(220.3227 mm, 98.9734 mm): Segment of U1 on F.Silkscreen
+    @(210.4062 mm, 108.2746 mm): Pad 2 [Net-(U1-D1)] of U1 on F.Cu
+[silk_over_copper]: Silkscreen clipped by solder mask
+    Local override; warning
+    @(220.3227 mm, 98.9734 mm): Segment of U1 on F.Silkscreen
+    @(212.2023 mm, 106.4786 mm): Pad 3 [Net-(U1-D2)] of U1 on F.Cu
+[silk_over_copper]: Silkscreen clipped by solder mask
+    Local override; warning
+    @(220.3227 mm, 98.9734 mm): Segment of U1 on F.Silkscreen
+    @(213.9983 mm, 104.6825 mm): Pad 4 [Net-(U1-D3)] of U1 on F.Cu
+[silk_over_copper]: Silkscreen clipped by solder mask
+    Local override; warning
+    @(220.3227 mm, 98.9734 mm): Segment of U1 on F.Silkscreen
+    @(215.7944 mm, 102.8865 mm): Pad 5 [Net-(U1-D4)] of U1 on F.Cu
+[silk_over_copper]: Silkscreen clipped by solder mask
+    Local override; warning
+    @(220.3227 mm, 98.9734 mm): Segment of U1 on F.Silkscreen
+    @(217.5904 mm, 101.0904 mm): Pad 6 [Net-(U1-D5)] of U1 on F.Cu
+[silk_over_copper]: Silkscreen clipped by solder mask
+    Local override; warning
+    @(220.3227 mm, 98.9734 mm): Segment of U1 on F.Silkscreen
+    @(219.3865 mm, 99.2944 mm): Pad 7 [unconnected-(U1-D6-Pad7)] of U1 on F.Cu
+[silk_over_copper]: Silkscreen clipped by solder mask
+    Local override; warning
+    @(186.4473 mm, 69.3551 mm): Polygon of G*** on F.Silkscreen
+    @(186.8100 mm, 68.5400 mm): PTH pad 4 [Net-(U1-D4)] of U2
+[silk_over_copper]: Silkscreen clipped by solder mask
+    Local override; warning
+    @(176.2794 mm, 66.6208 mm): Polygon of G*** on F.Silkscreen
+    @(179.1900 mm, 68.5400 mm): PTH pad 1 [GND] of U2
+[silk_over_copper]: Silkscreen clipped by solder mask
+    Local override; warning
+    @(176.2794 mm, 66.6208 mm): Polygon of G*** on F.Silkscreen
+    @(181.7300 mm, 68.5400 mm): PTH pad 2 [+3V3] of U2
+[silk_over_copper]: Silkscreen clipped by solder mask
+    Local override; warning
+    @(193.9543 mm, 76.0347 mm): Polygon of G*** on F.Silkscreen
+    @(200.1150 mm, 78.7350 mm): PTH pad 2 [GND] of BT1
+[silk_over_copper]: Silkscreen clipped by solder mask
+    Local override; warning
+    @(234.4000 mm, 124.2500 mm): Circle of SW2 on F.Silkscreen
+    @(234.6000 mm, 125.0000 mm): PTH pad 1 [GND] of SW2
+[silk_over_copper]: Silkscreen clipped by solder mask
+    Local override; warning
+    @(227.3349 mm, 141.7605 mm): Polygon of G*** on F.Silkscreen
+    @(225.8000 mm, 143.0000 mm): PTH pad 1 [GND] of SW3
+[silk_over_copper]: Silkscreen clipped by solder mask
+    Local override; warning
+    @(227.3349 mm, 141.7605 mm): Polygon of G*** on F.Silkscreen
+    @(225.8000 mm, 146.0000 mm): PTH pad 2 [Net-(U1-D2)] of SW3
+[silk_over_copper]: Silkscreen clipped by solder mask
+    Local override; warning
+    @(220.8000 mm, 142.2500 mm): Circle of SW3 on F.Silkscreen
+    @(221.0000 mm, 143.0000 mm): PTH pad 1 [GND] of SW3
+[silk_over_copper]: Silkscreen clipped by solder mask
+    Local override; warning
+    @(222.7367 mm, 139.1933 mm): Polygon of G*** on F.Silkscreen
+    @(221.0000 mm, 143.0000 mm): PTH pad 1 [GND] of SW3
+[silk_over_copper]: Silkscreen clipped by solder mask
+    Local override; warning
+    @(222.7367 mm, 139.1933 mm): Polygon of G*** on F.Silkscreen
+    @(221.0000 mm, 146.0000 mm): PTH pad 2 [Net-(U1-D2)] of SW3
+[silk_over_copper]: Silkscreen clipped by solder mask
+    Local override; warning
+    @(221.3238 mm, 111.5290 mm): Polygon of G*** on F.Silkscreen
+    @(219.9000 mm, 119.0000 mm): PTH pad 1 [GND] of SW1
+[silk_over_copper]: Silkscreen clipped by solder mask
+    Local override; warning
+    @(221.3238 mm, 111.5290 mm): Polygon of G*** on F.Silkscreen
+    @(219.9000 mm, 122.0000 mm): PTH pad 2 [Net-(U1-D0)] of SW1
+[silk_over_copper]: Silkscreen clipped by solder mask
+    Local override; warning
+    @(250.6263 mm, 114.7836 mm): Polygon of G*** on F.Silkscreen
+    @(234.6000 mm, 125.0000 mm): PTH pad 1 [GND] of SW2
+[silk_over_copper]: Silkscreen clipped by solder mask
+    Local override; warning
+    @(250.6263 mm, 114.7836 mm): Polygon of G*** on F.Silkscreen
+    @(239.4000 mm, 125.0000 mm): PTH pad 1 [GND] of SW2
+[silk_over_copper]: Silkscreen clipped by solder mask
+    Local override; warning
+    @(250.6263 mm, 114.7836 mm): Polygon of G*** on F.Silkscreen
+    @(234.6000 mm, 128.0000 mm): PTH pad 2 [Net-(U1-D1)] of SW2
+[silk_over_copper]: Silkscreen clipped by solder mask
+    Local override; warning
+    @(250.6263 mm, 114.7836 mm): Polygon of G*** on F.Silkscreen
+    @(239.4000 mm, 128.0000 mm): PTH pad 2 [Net-(U1-D1)] of SW2
+[silk_over_copper]: Silkscreen clipped by solder mask
+    Local override; warning
+    @(214.9000 mm, 118.2500 mm): Circle of SW1 on F.Silkscreen
+    @(215.1000 mm, 119.0000 mm): PTH pad 1 [GND] of SW1
+
+** Found 0 unconnected pads **
+
+** Found 0 Footprint errors **
+
+** Ignored checks **
+    - Footprint has no courtyard defined
+    - Track endpoint not centered on via
+    - Tuning profile track geometries
+    - Footprint doesn't match symbol's footprint filters
+    - Footprint component type doesn't match footprint pads
+
+** End of Report **
