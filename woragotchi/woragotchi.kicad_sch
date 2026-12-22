@@ -3239,7 +3239,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "Seeed_Studio_XIAO_Series:XIAO-ESP32-C3-SMD"
+		(property "Footprint" "XIAO:XIAO-ESP32-C3-DIP-SMD"
 			(at 94.742 110.744 0)
 			(hide yes)
 			(show_name no)
@@ -3457,7 +3457,7 @@
 				)
 			)
 		)
-		(property "Footprint" "Connector_PinHeader_2.54mm:PinHeader_1x02_P2.54mm_Vertical"
+		(property "Footprint" "Connector_PinHeader_2.54mm:PinHeader_1x02_P2.54mm_Horizontal"
 			(at 131.826 128.27 90)
 			(hide yes)
 			(show_name no)

@@ -32,4 +32,20 @@ created_at: "2026-12-20"
 
 ![KiCad w Screen](https://cdn.hackclub.com/01a299b0-d175-7d54-b80a-74931d4a7e80/paste-1797874831340.png)
 
+![Sketches for the pcb design](https://cdn.hackclub.com/01a29b0b-cc17-7929-91b4-a57fc7239d30/paste-1797897569659.png)
+
 **Total time spent: 3h**
+
+
+# December 21th: <Making the design!>
+<With starting to work on pcb, I needed to get a solid design that Im gonna make my tomagatchi based off. I wanted design something genuinely custom and unique, so i didnt want to have any basic shape. I decides using this upside down heart shape after so many different ideas.>>
+![Sketches for the pcb design](https://cdn.hackclub.com/01a29b0b-cc17-7929-91b4-a57fc7239d30/paste-1797897569659.png)
+
+<With the basic sketch done, I drew it out digitally and turned it into a dxf, and got my pattern on to the pcb with a rought layout of all the pieces. I still need to add the 3d Models for each one of these, but other than that, I also want to add some like custom art on to the piece but like just graphics>>
+![3d Render of the pcb](https://cdn.hackclub.com/01a29bd0-485a-791b-bbf8-51ce3428601f/paste-1797910446876.png)
+
+<Lastly for the day I made my silk screen art for this, and i think it came out pretty cool! and a little tracing but im gonna have to update is all>>
+![3d view of silkscreen art](https://cdn.hackclub.com/01a29ca0-596d-7fe2-8ca5-d024e641f239/paste-1797924083424.png)
+
+
+**Total time spent: 2h**
