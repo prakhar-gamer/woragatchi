@@ -65,3 +65,17 @@ I fixed to footprints like the switches that I messed up with becasue. i acciden
 ![DRC End](https://cdn.hackclub.com/01a29ef7-0382-76e5-ad58-301c06535fb4/paste-1797963316981.png)
 >>
 **Total time spent: 1.5h**
+
+
+# December 22th+23: <Finishing the PCB! + Making BOM>
+<Prepping The Pcb Submission with exporting gbr files, and actually writting up my readme. Most of it was easy, and just mostly taking screenshots and a little writting. I gotta clean up my file structure before submission though.
+![image](https://cdn.hackclub.com/01a29f83-5b99-74a5-a1b9-e8dfe2cd630e/paste-1797972515062.png)>>
+<Making the BOM was difficult, because I never imagined the pieces being so expensive, to ship. I had assumed that I would just order it from one place but between digikey and LCSC It seemed like both had their benefits and negative but balancing what pieces to get from each was confusing.>>
+
+<Due Digikey not having the right screen, i decided to go with lcsc, but shipping was still to expensive imo. A problem i faced was that the 3.7v lipo battery was just not avaliable to purchase on either platforms so I'm buying it off amazon, btu now the cost of the items to expensive>>
+
+<My Price is already super close to 40, so I dont think I'll be able to get a 3d Printed case, so I guess a lego case or plane pcb gonna have to work.>>
+
+<SHIPPING + HANDLING MORE EXPENSIVE THEN THE PRODUCTS ![image](https://cdn.hackclub.com/01a2a477-c032-7bf3-b4a7-ce57403cce6a/paste-1798055640289.png)>>
+
+**Total time spent: 2hr**
