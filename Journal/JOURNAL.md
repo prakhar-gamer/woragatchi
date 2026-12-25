@@ -79,3 +79,14 @@ I fixed to footprints like the switches that I messed up with becasue. i acciden
 <SHIPPING + HANDLING MORE EXPENSIVE THEN THE PRODUCTS ![image](https://cdn.hackclub.com/01a2a477-c032-7bf3-b4a7-ce57403cce6a/paste-1798055640289.png)>>
 
 **Total time spent: 2hr**
+
+# December 23: <Designing the enclsoure>
+<Starting to use onshape, I used it in the past, but when moving on to work on this project it was way differnet. THe base of the shape wasn't a outline that I could extract, but after multiple different techniques, had to make a custom spline object and use construction lines, to get the base model of the shell.
+![image](https://cdn.hackclub.com/01a2a565-42a7-7599-a09f-b982897406f7/paste-1798071206021.png)>>
+<Then I worked on the outer wall done, but the problem i faced was due to the way i drew the sketch, and not knowing that i had to disable the projection of the pcb, I was unable to select just the inner sketch to extreude for the base and the screen holes. I went against he proble of extruding the pcb shape and it extruded with the holes, so I had to find out a different method.
+![image](https://cdn.hackclub.com/01a2a578-c49d-78c9-98ec-a59800f9ffa7/paste-1798072483908.png)>>
+<After spending longer then i want to admit on trying to figure out how to get a good shape outline for the case, I finally got the bottom half done, with using the inset method, and disabling the ghost to get the selection, I was able to get some the top half and bototm half with the screw holes done ![ TopHalf Case](https://cdn.hackclub.com/01a2aa05-9333-7148-87ed-7461dbc2044b/paste-1798148820687.png)>>
+
+<This is what the final case looked liek after making the holes and a better edge with proper allignment <![in assembly exported](https://cdn.hackclub.com/01a2aa07-c0da-74ae-afb1-ff2a4a54eaf7/paste-1798148963314.png)>>>>
+
+**Total time spent: 3hr**

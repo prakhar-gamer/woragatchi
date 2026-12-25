@@ -530,7 +530,7 @@
       "netlist": "",
       "plot": "../finalProjectFiles/GerberFiles/",
       "specctra_dsn": "",
-      "step": "",
+      "step": "../pcb3dModel.step",
       "vrml": ""
     },
     "page_layout_descr_file": ""
