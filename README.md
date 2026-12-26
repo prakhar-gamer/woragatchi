@@ -1,5 +1,9 @@
 # Woragatchi
 
+## I wanna include the final build here instead
+![Enclosure](https://cdn.hackclub.com/01a2b111-f02f-7528-9e0b-6caf27e840cd/paste-1798267071060.png)
+
+
 ## What Is This?
 This is a tomagatchi, but rather then you taking the care of the pet by clicking the button, you take care of it by tracking how long you work. You start a 30min or 1 hour timer, and the rule is you pause it every time you stop working. Every time the timer finishes your little guy gets happy, or sad if you didn't do it for some time.
 
