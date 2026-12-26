@@ -6,17 +6,31 @@ This is a tomagatchi, but rather then you taking the care of the pet by clicking
 ## Why did I make this?
 I made this because I think having a bit more accountability and using this to track my genuine worktime, can help me improve myself, and just make the work a bit more enjoyable.
 
-## How to Use it (In progress)
-The absolute top, and bottom button is to navigate menues, while the middle button is to select the answer. 
+## What I learned?
+Currently, I've mainly learned alot about reading spec sheets, resistors, and using software like kiCad, and OnShape better. I think when I physically build it then I would learn how to solder and build cool stuff physically and I think that would be really cool.
 
-The screen displays useful info.
+## How to Use it
+To use the tomagatchi, when the screen is off any button wakes it up.
+On Awake mode: The UP button feeds the glob (30 min), the middle button puts it back to sleep, and the bottom button is to play (60 min). During Timer Mode: up botton turns on/off display, middle button pause/resume timer, bottom button cancels the timer and goes back to the main screen.
 
-The LED light represents the mood of the gatchi, and if it blinks that means the battery is going to die.
+## Specs
+
+Microcontroler: XIAO ESP32 C3
+Display: 0.96inch I2C OLED
+Power: 3.7V 380mAh LiPo battery
+Light: RGB LED
+Input: 3 buttons
+Buzzer: passive piezo Buzzer
+
+## Features/How It Works
+The Woragatchi is similar to a traditional tomagatchi but with the unique feature of having a timer based reward system. The timer is suppose to track how long you did something for, and every interval of time that the task requires, you get the reward for a woragatchi. It works through a tiny keychain device powered by a esp32C3, and uses 3 buttons to navigate the menues, with a screen that displays your woragatchi. Also eventually when I can physically use it the light could represent either battery health, or the health of the woragatchi. 
 
 ## 3D model
+![Enclosure](https://cdn.hackclub.com/01a2b111-f02f-7528-9e0b-6caf27e840cd/paste-1798267071060.png)
 ![Pcb](https://cdn.hackclub.com/01a29f7a-d277-7f3b-90fe-a5116b7a5619/paste-1797971955427.png)
 
-## PCB
+## PCB + Schem
+![Schematic](https://cdn.hackclub.com/01a2b119-37c3-7e0f-8947-850d4cec005e/paste-1798267549414.png)
  ![PCb](https://cdn.hackclub.com/01a29f88-cb92-7beb-a888-2a1c8013b3fb/paste-1797972871801.png)
 
 ## BOM - w/o enclosure

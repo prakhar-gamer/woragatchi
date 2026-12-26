@@ -90,3 +90,15 @@ I fixed to footprints like the switches that I messed up with becasue. i acciden
 <This is what the final case looked liek after making the holes and a better edge with proper allignment <![in assembly exported](https://cdn.hackclub.com/01a2aa07-c0da-74ae-afb1-ff2a4a54eaf7/paste-1798148963314.png)>>>>
 
 **Total time spent: 3hr**
+
+# December 25: <Making the firmware>
+<Setting the arduino ide was really easy thanks to the guide and i got the board to show up asap!
+![image](https://cdn.hackclub.com/01a2af4c-4c64-7b3e-b9bc-69f3376485a6/paste-1798237341589.png)>>
+<I dont really know the langauge the code is written with so I just started off with following the guide one for one, then I start on what I want different from a normal one. My woragatchi is suppose to be like a reinforcment for when i work, so I made it so that every action is gonna require a certain amount of work time to do. Like eat is going to cost 30 min of work, while play is going to require 1 hour of work. The thing that i really want is a physical timer on the screen bec ause, when i work it helps me knowing how much longer i gotta work, so the screen would show how many minutes before the action is finished. I worked out the entire game flow and realized i needed 5 custom face sprites, and a symbol for each action. In total 7 custom sprites. HEre is my fav face
+![face sleep](https://cdn.hackclub.com/01a2af5a-b567-7d07-95ab-70ad06668925/paste-1798238286714.png)>>
+<I think the face art might be to high res its 64x64 but we'll find out when we actually build it so i mnot redoing all the art
+![Over 300Lines of code of Art!!!!](https://cdn.hackclub.com/01a2af66-874c-7889-9e51-8e838f9a1fbd/paste-1798239060788.png)>>
+<Since I didn't know how to code in this language, I heavily used ai in making the code. I attempted to read through all the code though and to the best of my ability add changes that I thought was viable, The entire code idea of the systesm were gerneated by me though, sorry if I wasnt suppose to use ai in the firmware part.>>
+
+
+**Total time spent: 1.5hr**
